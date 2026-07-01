@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1722"/>
+      <stop offset="100%" stop-color="#23191c"/>
+    </linearGradient>
+    <linearGradient id="nature" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dbe6ea"/>
+      <stop offset="100%" stop-color="#55707d"/>
+    </linearGradient>
+    <linearGradient id="history" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f1419"/>
+      <stop offset="100%" stop-color="#aa6938"/>
+    </linearGradient>
+    <linearGradient id="fantasy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140d1f"/>
+      <stop offset="100%" stop-color="#7d2234"/>
+    </linearGradient>
+    <linearGradient id="archive" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dad2c3"/>
+      <stop offset="100%" stop-color="#89745f"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 44px 'Malgun Gothic', sans-serif; fill: #f5efe3; }
+      .subtitle { font: 600 24px 'Malgun Gothic', sans-serif; fill: #f5efe3; }
+      .body { font: 400 19px 'Malgun Gothic', sans-serif; fill: #f0eadf; }
+      .label { font: 700 18px 'Malgun Gothic', sans-serif; fill: #111; }
+      .small { font: 400 15px 'Malgun Gothic', sans-serif; fill: #f5efe3; }
+    </style>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#bg)"/>
+  <text x="72" y="88" class="title">Romanticism: Sublime Passage Moodboard</text>
+  <text x="72" y="126" class="body">낭만주의 3D 가상 전시를 위한 공간 무드, 색채, 조명, 타이포 방향</text>
+
+  <g transform="translate(70 180)">
+    <rect width="790" height="420" rx="28" fill="url(#nature)"/>
+    <rect x="28" y="30" width="320" height="210" rx="24" fill="#aec5cf" opacity="0.85"/>
+    <circle cx="585" cy="118" r="72" fill="#e9efe7" opacity="0.7"/>
+    <path d="M18 315 C160 250 250 360 380 300 S620 240 772 320 L772 392 L18 392 Z" fill="#304552" opacity="0.9"/>
+    <text x="28" y="276" class="subtitle">Board A. 자연의 숭고</text>
+    <text x="28" y="312" class="body">안개 낀 절벽, 차가운 새벽빛, 먼 수평선, 고독한 인물 실루엣</text>
+    <rect x="28" y="338" width="58" height="58" rx="12" fill="#dbe6ea"/>
+    <rect x="98" y="338" width="58" height="58" rx="12" fill="#8ba0aa"/>
+    <rect x="168" y="338" width="58" height="58" rx="12" fill="#55707d"/>
+    <rect x="238" y="338" width="58" height="58" rx="12" fill="#273946"/>
+    <text x="610" y="344" class="small">Light: diffuse dawn glow</text>
+    <text x="610" y="372" class="small">Texture: stone, fog, matte wood</text>
+    <text x="610" y="400" class="small">Mood: awe, solitude, stillness</text>
+  </g>
+
+  <g transform="translate(940 180)">
+    <rect width="790" height="420" rx="28" fill="url(#history)"/>
+    <rect x="36" y="36" width="310" height="190" rx="20" fill="#22080b" opacity="0.6"/>
+    <path d="M380 74 L734 74 L734 242 C684 230 644 208 602 184 C552 156 506 134 458 126 C426 120 402 110 380 92 Z" fill="#db9154" opacity="0.55"/>
+    <path d="M40 352 C144 278 250 314 318 284 C424 236 562 242 748 348 L748 390 L40 390 Z" fill="#2d1415" opacity="0.75"/>
+    <text x="36" y="276" class="subtitle">Board B. 혁명과 드라마</text>
+    <text x="36" y="312" class="body">강한 명암, 버건디 포인트, 군중의 밀도, 무대 같은 스포트라이트</text>
+    <rect x="36" y="338" width="58" height="58" rx="12" fill="#3f1419"/>
+    <rect x="106" y="338" width="58" height="58" rx="12" fill="#7a2f2e"/>
+    <rect x="176" y="338" width="58" height="58" rx="12" fill="#aa6938"/>
+    <rect x="246" y="338" width="58" height="58" rx="12" fill="#e0c39a"/>
+    <text x="566" y="344" class="small">Light: theatrical center spot</text>
+    <text x="566" y="372" class="small">Texture: velvet, aged wood, brass</text>
+    <text x="566" y="400" class="small">Mood: tension, uprising, urgency</text>
+  </g>
+
+  <g transform="translate(70 660)">
+    <rect width="790" height="420" rx="28" fill="url(#fantasy)"/>
+    <rect x="32" y="42" width="250" height="140" rx="18" fill="#0b0811" opacity="0.8"/>
+    <circle cx="622" cy="134" r="82" fill="#d65d62" opacity="0.32"/>
+    <path d="M52 350 C180 320 278 226 390 224 C508 224 590 314 742 350 L742 388 L52 388 Z" fill="#0a0b10" opacity="0.88"/>
+    <text x="32" y="276" class="subtitle">Board C. 환상과 악몽</text>
+    <text x="32" y="312" class="body">좁은 복도, 검은 벽, 적색 포인트광, 고딕 곡선과 긴 그림자</text>
+    <rect x="32" y="338" width="58" height="58" rx="12" fill="#140d1f"/>
+    <rect x="102" y="338" width="58" height="58" rx="12" fill="#30172f"/>
+    <rect x="172" y="338" width="58" height="58" rx="12" fill="#7d2234"/>
+    <rect x="242" y="338" width="58" height="58" rx="12" fill="#e7d8cf"/>
+    <text x="552" y="344" class="small">Light: low ambient + red rim</text>
+    <text x="552" y="372" class="small">Texture: matte plaster, smoke, metal</text>
+    <text x="552" y="400" class="small">Mood: unease, wonder, obsession</text>
+  </g>
+
+  <g transform="translate(940 660)">
+    <rect width="790" height="420" rx="28" fill="url(#archive)"/>
+    <rect x="36" y="44" width="320" height="178" rx="18" fill="#f4ece0" opacity="0.75"/>
+    <rect x="400" y="58" width="318" height="46" rx="10" fill="#bca68b" opacity="0.9"/>
+    <rect x="400" y="118" width="256" height="18" rx="8" fill="#6d5c4c" opacity="0.8"/>
+    <rect x="400" y="154" width="290" height="18" rx="8" fill="#6d5c4c" opacity="0.8"/>
+    <rect x="400" y="190" width="222" height="18" rx="8" fill="#6d5c4c" opacity="0.8"/>
+    <text x="36" y="276" class="subtitle" fill="#241b14">Board D. 아카이브와 정리</text>
+    <text x="36" y="312" class="body" fill="#2a2118">브론즈 프레임, 연표 그래픽, 라벨 시스템, 박물관 연구실 같은 정돈된 공간</text>
+    <rect x="36" y="338" width="58" height="58" rx="12" fill="#f1e8d9"/>
+    <rect x="106" y="338" width="58" height="58" rx="12" fill="#cdb89b"/>
+    <rect x="176" y="338" width="58" height="58" rx="12" fill="#89745f"/>
+    <rect x="246" y="338" width="58" height="58" rx="12" fill="#4a3f33"/>
+    <text x="558" y="344" class="small" fill="#2a2118">Light: even reading light</text>
+    <text x="558" y="372" class="small" fill="#2a2118">Texture: paper, bronze, oak</text>
+    <text x="558" y="400" class="small" fill="#2a2118">Mood: clarity, reflection, synthesis</text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#1e2940"/>
+  <rect x="120" y="120" width="1360" height="660" rx="34" fill="#2f4165"/>
+  <rect x="240" y="220" width="1120" height="220" rx="22" fill="#1a2438"/>
+  <rect x="650" y="560" width="300" height="90" rx="45" fill="#d6b27f"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S10 엔딩 및 퇴장</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">전시 메시지를 회수하고 다시 관람할지 퇴장할지 선택하는 마무리 장면</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#c7b194"/>
+  <rect x="120" y="120" width="1360" height="660" rx="34" fill="#f3ebdc"/>
+  <rect x="240" y="250" width="1120" height="150" rx="18" fill="#8c745c"/>
+  <rect x="240" y="460" width="320" height="210" rx="18" fill="#d9c7b3"/>
+  <rect x="640" y="460" width="320" height="210" rx="18" fill="#d9c7b3"/>
+  <rect x="1040" y="460" width="320" height="210" rx="18" fill="#d9c7b3"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#2a2118">S09 비교 아카이브</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#2a2118">작가 축 비교 테이블과 연표가 학습 내용을 정리하는 분석 구간</text>
+</svg>

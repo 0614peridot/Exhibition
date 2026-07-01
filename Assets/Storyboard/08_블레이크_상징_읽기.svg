@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#341923"/>
+  <rect x="110" y="110" width="900" height="680" rx="34" fill="#120d14"/>
+  <rect x="1060" y="110" width="430" height="680" rx="34" fill="#e7dccd"/>
+  <rect x="1120" y="200" width="310" height="90" rx="16" fill="#7d2234"/>
+  <rect x="1120" y="340" width="310" height="90" rx="16" fill="#b77a51"/>
+  <rect x="1120" y="480" width="310" height="90" rx="16" fill="#5b3a2a"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S08 블레이크 상징 읽기</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">작품 옆 키워드 UI와 확대 뷰가 상징 해설의 리듬을 만들어 줌</text>
+</svg>

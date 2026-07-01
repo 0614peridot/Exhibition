@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#314d5b"/>
+  <rect x="120" y="110" width="1360" height="680" rx="36" fill="#dbe6ea"/>
+  <path d="M120 650 C360 520 640 560 860 520 C1070 482 1260 530 1480 650 L1480 790 L120 790 Z" fill="#5d7987"/>
+  <rect x="640" y="180" width="320" height="250" rx="14" fill="#728a96"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S02 1관 첫 진입</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">안개와 새벽빛 속에서 프리드리히 작품이 관람 동선을 끌어당김</text>
+</svg>

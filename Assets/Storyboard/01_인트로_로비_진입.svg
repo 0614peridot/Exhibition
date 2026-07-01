@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#243446"/>
+  <rect x="110" y="110" width="1380" height="680" rx="36" fill="#ccb899"/>
+  <rect x="650" y="180" width="300" height="420" rx="18" fill="#7a5848"/>
+  <rect x="240" y="250" width="220" height="260" rx="18" fill="#f0e6d6"/>
+  <rect x="1140" y="250" width="220" height="260" rx="18" fill="#f0e6d6"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S01 인트로 로비 진입</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">타이틀 월과 조작 가이드, 큐레이터 소개가 한눈에 보이는 시작 장면</text>
+</svg>

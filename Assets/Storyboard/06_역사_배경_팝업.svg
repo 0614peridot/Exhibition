@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#5a352d"/>
+  <rect x="120" y="120" width="1360" height="660" rx="34" fill="#d8b79b"/>
+  <rect x="220" y="220" width="280" height="360" rx="18" fill="#f6eddc"/>
+  <rect x="560" y="220" width="280" height="360" rx="18" fill="#f6eddc"/>
+  <rect x="900" y="220" width="280" height="360" rx="18" fill="#f6eddc"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S06 역사 배경 팝업</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">난파 사건과 혁명 배경이 카드형 정보로 떠서 작품 해석을 돕는 장면</text>
+</svg>

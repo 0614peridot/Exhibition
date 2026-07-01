@@ -1,0 +1,8 @@
+newmtl frame5
+Ka 1.0000 1.0000 1.0000
+Kd 1.0000 1.0000 1.0000
+Ks 0.0000 0.0000 0.0000
+d 1.0
+illum 2
+map_Kd texture_pbr_20250901.png
+map_Bump texture_pbr_20250901_normal.png

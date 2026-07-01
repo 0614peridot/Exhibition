@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#4d2b28"/>
+  <rect x="110" y="110" width="1380" height="680" rx="36" fill="#aa724e"/>
+  <rect x="210" y="180" width="360" height="380" rx="16" fill="#2b1717"/>
+  <rect x="1030" y="180" width="360" height="380" rx="16" fill="#501d1e"/>
+  <circle cx="800" cy="270" r="90" fill="#d3a16a" opacity="0.55"/>
+  <text x="120" y="80" font-family="Malgun Gothic, sans-serif" font-size="34" font-weight="700" fill="#f5efe4">S05 2관 메인홀 도착</text>
+  <text x="130" y="845" font-family="Malgun Gothic, sans-serif" font-size="24" fill="#f5efe4">대형 역사화 두 점이 대면하며 집단 감정과 비극의 밀도를 형성</text>
+</svg>
